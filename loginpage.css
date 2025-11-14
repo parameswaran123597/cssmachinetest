@@ -1,0 +1,60 @@
+.main{
+    display: flex;
+    margin-top: 54px;
+}
+.left{
+    flex: 0.3;
+    background: linear-gradient(to bottom,#B7C9E2,#FFFFF0);
+    width: 25%;
+}
+.right{
+    flex: 0.35;
+    background-color: white;
+
+}
+
+
+.container h2{
+    color: orangered;
+    
+}
+.container button{
+    color: white;
+    background-color: orangered;
+    padding: 5px 65px;
+    border: none;
+    width: 98%;
+}
+body{
+    background: rgb(41, 37, 37);
+    font-family: sans-serif;
+    align-items: center;
+    justify-content: center;
+    
+   
+}
+.container{
+    width: 400px;
+    padding: 100px 5px;
+    background: white;
+     margin-left: 0;
+     margin-top: 40px;
+     justify-content: start;
+}
+.container input[type="email"],.container input[type="password"]{
+    width: 100%;
+    color: white;
+    border: 1px solid rgb(224, 200, 200)
+}
+@media (max-width: 600px){
+    .main{
+        flex-direction: column;
+    }
+    .left{
+        display: none;
+        
+    }
+    .right{
+        flex: 1;
+    }
+}

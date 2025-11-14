@@ -1,0 +1,8 @@
+table,th,td{
+    border: 1px solid;
+}
+
+th,td{
+    color: white;
+    background: gray;
+}

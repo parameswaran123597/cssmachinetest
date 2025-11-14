@@ -1,0 +1,11 @@
+a{
+color: white;
+text-decoration: none;
+border: 4px;
+background: grey;
+padding: 5px 10px;
+
+}
+a:hover{
+    opacity: 0.5;
+}
